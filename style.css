@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+/* Barra de navegación */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  justify-content: flex-start; 
+  align-items: center;
+  background: black;
+  color: white;
+  padding: 2rem 4rem;
+}
+
+.navbar ul {
+   list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin-left: 4rem
+}
+
+.navbar ul li {
+  cursor: pointer;
+     margin: 0 1rem;
+    font-size: 2rem;
+}
+
+.navbar .icons img {
+  width: 10px;
+  margin-left: 2rem;
+  cursor: pointer;
+}
+
+/* Sección hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e3a8a; /* azul */
+  color: white;
+  padding: 4rem 17rem;
+}
+
+.hero-text h2 {
+  font-size: 1.6rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.hero-text h1 {
+  font-size: 4rem;
+  margin-bottom: 5rem;
+}
+
+.hero-text p {
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+.hero-text button {
+  padding: 1rem 2rem;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-img img {
+  width: 220px;
+}
+
+/* Catálogo de libros */
+.books {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  padding: 4rem 6rem;
+}
+
+.book {
+  text-align: center;
+}
+
+.book img {
+  width: 220px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.book h3 {
+  font-size: 2rem;
+}
